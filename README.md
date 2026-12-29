@@ -2,7 +2,7 @@
 
 Digital Business Card built for Connection 🪬
 
-[![A screenshot of the ConnectCard Website](https://github.com/ikrishg/ConnectCard/raw/main/.github/screenshot.png)](https://connect.krishg.com)
+[![A screenshot of the ConnectCard Website](https://github.com/ikrishg/ConnectCard/raw/main/.github/screenshot.png)](https://ikrishg.github.io/ConnectCard/)
 
 ## 👋 Introduction
 
